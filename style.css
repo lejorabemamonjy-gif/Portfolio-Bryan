@@ -1,5 +1,5 @@
 /* 1. Couleurs : on les définit une seule fois (variables) */
-/* Thème sombre par défaut (aussi sans JavaScript) */
+/* Thème sombre par défaut */
 :root {
     --bg: #0b0d12;
     --surface: #12151c;
